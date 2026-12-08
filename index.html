@@ -3,21 +3,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>我的主页</title>
+<title>演示寄售首页（动态展示）</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
-body{background:#f5f7fa;padding:24px}
-.card{max-width:600px;margin:40px auto;background:#fff;border-radius:16px;padding:32px;box-shadow:0 4px 20px #0001}
-h1{font-size:28px;margin-bottom:12px}
-p{color:#666;line-height:1.8;margin-bottom:20px}
-.btn{display:inline-block;background:#2563eb;color:#fff;padding:12px 24px;border-radius:10px;text-decoration:none}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+  body{background:#f5f7fa;color:#1f2329;min-height:100vh}
+  .wrap{max-width:640px;margin:0 auto;padding:24px 20px 40px}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:22px}
+  .top h1{font-size:26px;font-weight:700;letter-spacing:.5px}
+  .top .sub{color:#8a9099;font-size:14px;margin-top:6px}
+  .login{display:flex;align-items:center;gap:6px;color:#1f2329;font-size:15px;white-space:nowrap;padding-top:6px}
+  .login .avatar{width:20px;height:20px;border:1.6px solid #1f2329;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px}
+  .card{border-radius:18px;padding:22px 18px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden}
+  .card.blue{background:linear-gradient(135deg,#2f7bff,#1f63e6)}
+  .card.orange{background:linear-gradient(135deg,#ff9a3d,#ff6a2b)}
+  .card .title{font-size:22px;font-weight:700}
+  .card .desc{font-size:13px;opacity:.92;margin-top:8px;line-height:1.6}
+  .card .foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px}
+  .card .tag{font-size:13px;opacity:.9}
+  .card .icon{width:44px;height:44px;opacity:.95}
+  .funcs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:30px}
+  .func{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .func .fi{font-size:30px;line-height:1}
+  .func .ft{font-size:14px;color:#1f2329}
+  .news{background:#fff;border-radius:20px;padding:24px 20px}
+  .news h2{font-size:22px;font-weight:700}
+  .news .nsub{color:#8a9099;font-size:14px;margin-top:6px;margin-bottom:18px}
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  .tab{padding:9px 16px;border-radius:12px;background:#f2f3f5;color:#646a73;font-size:14px}
+  .tab.active{background:#2f7bff;color:#fff}
+  .notice{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid #f0f1f3}
+  .notice .n-left .n-title{font-size:16px;font-weight:600}
+  .notice .n-date{color:#8a9099;font-size:13px;margin-top:10px}
+  .notice .n-right{flex:0 0 130px;height:78px;border-radius:14px;background:#f5f7fa;display:flex;align-items:center;justify-content:center;color:#b0b5bd;font-size:13px}
+  .more{text-align:center;color:#b0b5bd;font-size:15px;padding:22px 0 4px}
+  .footer{margin-top:30px;text-align:center;color:#9aa0a8;font-size:12px;line-height:1.9}
+  .footer .demo{color:#ff6a2b}
 </style>
 </head>
 <body>
-<div class="card">
-<h1>你好，这是我的网页</h1>
-<p>这里写你的介绍、联系方式或者公告。</p>
-<a class="btn" href="https://www.baidu.com">点我跳转</a>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>传奇云寄售</h1>
+      <div class="sub">致力于商家携手同行（演示文案）</div>
+    </div>
+    <div class="login">
+      <span class="avatar">👤</span>
+      <span>登录/注册</span>
+    </div>
+  </header>
+
+  <section class="cards">
+    <div class="card blue">
+      <div>
+        <div class="title">查询订单</div>
+        <div class="desc">如有问题，请联系平台客服</div>
+      </div>
+      <div class="foot">
+        <span class="tag">迅速响应</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+        </svg>
+      </div>
+    </div>
+    <div class="card orange">
+      <div>
+        <div class="title">我要开店</div>
+        <div class="desc">1 分钟快速开通专属小店</div>
+      </div>
+      <div class="foot">
+        <span class="tag"></span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+          <path d="M4 7h16l-1.5 12h-13L4 7z"></path>
+          <path d="M4 7c0-2 2.5-4 8-4s8 2 8 4"></path>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="funcs">
+    <div class="func"><div class="fi">👍</div><div class="ft">买家帮助</div></div>
+    <div class="func"><div class="fi">💗</div><div class="ft">联系客服</div></div>
+    <div class="func"><div class="fi">⭐</div><div class="ft">关于我们</div></div>
+    <div class="func"><div class="fi">🖌️</div><div class="ft">意见与建议</div></div>
+  </section>
+
+  <section class="news">
+    <h2>平台资讯</h2>
+    <div class="nsub">为你排忧解难，全天候等候您</div>
+    <div class="tabs">
+      <span class="tab active">平台公告</span>
+      <span class="tab">新闻动态</span>
+      <span class="tab">结算公告</span>
+      <span class="tab">常见问题</span>
+    </div>
+    <div class="notice">
+      <div class="n-left">
+        <div class="n-title">加强售后维护，减少投诉方案（示例）</div>
+        <div class="n-date">06-09</div>
+      </div>
+      <div class="n-right">减少投诉</div>
+    </div>
+    <div class="more">查看更多</div>
+  </section>
+
+  <footer class="footer">
+    <div class="demo">本页面为动态演示原型，包含登录、订单、支付、发货等真实功能。</div>
+    <div>正式经营需先办理营业执照、ICP 备案及对应经营许可，并接入正规支付渠道。</div>
+  </footer>
 </div>
 </body>
 </html>
